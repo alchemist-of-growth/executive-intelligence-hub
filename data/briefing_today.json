@@ -1,6 +1,6 @@
 {
-  "date": "December 21, 2026",
-  "generated_at": "09:51 AM IST",
+  "date": "December 22, 2026",
+  "generated_at": "09:39 AM IST",
   "reading_time_minutes": 8,
   "top_macro_signals": [
     "SEBI and RBI tightening risk architectures while accelerating instant digital rails (Account Aggregator, vKYC).",
@@ -10,6 +10,23 @@
   "briefing_cards": [
     {
       "id": "card-1",
+      "headline": "NSDL adds bank deposits to investor statements via Saafe Tech",
+      "category": "FinTech & WealthTech",
+      "source": "Economic Times BFSI",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nsdl-adds-bank-deposits-to-investor-statements-via-saafe-tech/articleshow/136922732.cms",
+      "summary": "NSDL has selected Groww-backed Saafe to connect bank deposit details with investors’ consolidated investment statements. With customer consent, statements will show deposits alongside shares, bonds and mutual funds, expanding the information investors can review. Saafe will link NSDL with two RBI-li",
+      "pl_impact": "Opportunities to optimize CAC payback and expand high-yield cross-sell corridors (PMS, structured notes) across the active digital client base.",
+      "action_trigger": "Engage peer group on product-led growth loops and automated lifecycle servicing.",
+      "tags": [
+        "BFSI",
+        "Growth",
+        "FinTech",
+        "Strategy"
+      ],
+      "audio_text": "Story from Economic Times BFSI: NSDL adds bank deposits to investor statements via Saafe Tech. Details: NSDL has selected Groww-backed Saafe to connect bank deposit details with investors’ consolidated investment statements. With customer consent, statements will show deposits alongside shares, bonds and mutual funds, expanding the information investors can review. Saafe will link NSDL with two RBI-li. Strategic P&L take: Opportunities to optimize CAC payback and expand high-yield cross-sell corridors (PMS, structured notes) across the active digital client base."
+    },
+    {
+      "id": "card-2",
       "headline": "SEBI: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -26,7 +43,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments. Details: Securities and Exchange Board of India circular: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-2",
+      "id": "card-3",
       "headline": "SEBI: Review of Framework related to exit offer in case of change in sponsor for REITs​",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -43,7 +60,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Review of Framework related to exit offer in case of change in sponsor for REITs​. Details: Securities and Exchange Board of India circular: Review of Framework related to exit offer in case of change in sponsor for REITs​. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-3",
+      "id": "card-4",
       "headline": "SEBI: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -60,7 +77,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs. Details: Securities and Exchange Board of India circular: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-4",
+      "id": "card-5",
       "headline": "SEBI: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -77,7 +94,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs). Details: Securities and Exchange Board of India circular: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs). Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-5",
+      "id": "card-6",
       "headline": "SEBI: FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -92,23 +109,6 @@
         "Strategy"
       ],
       "audio_text": "Story from SEBI Official Circulars: SEBI: FPI Participation in Exchange Traded Commodity Derivatives (ETCDs). Details: Securities and Exchange Board of India circular: FPI Participation in Exchange Traded Commodity Derivatives (ETCDs). Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
-    },
-    {
-      "id": "card-6",
-      "headline": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
-      "category": "FinTech & WealthTech",
-      "source": "ET Markets - Stocks & Broking",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms",
-      "summary": "Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%. Poly Medicure led the rally, followed by Rubicon Research and NSE, despite muted gains in the Sensex.",
-      "pl_impact": "Opportunities to optimize CAC payback and expand high-yield cross-sell corridors (PMS, structured notes) across the active digital client base.",
-      "action_trigger": "Engage peer group on product-led growth loops and automated lifecycle servicing.",
-      "tags": [
-        "BFSI",
-        "Growth",
-        "FinTech",
-        "Strategy"
-      ],
-      "audio_text": "Story from ET Markets - Stocks & Broking: Concurrent Gainers: 9 stocks gained for 5 days in a row. Details: Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%. Poly Medicure led the rally, followed by Rubicon Research and NSE, despite muted gains in the Sensex.. Strategic P&L take: Opportunities to optimize CAC payback and expand high-yield cross-sell corridors (PMS, structured notes) across the active digital client base."
     }
   ]
 }
