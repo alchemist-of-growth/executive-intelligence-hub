@@ -7,7 +7,7 @@
     "source": "SEBI Official Circulars",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Market Regulation",
-    "published": "2026-12-28",
+    "published": "2026-12-29",
     "tags": [
       "SEBI",
       "REGULATION",
@@ -23,7 +23,7 @@
     "source": "SEBI Official Circulars",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Market Regulation",
-    "published": "2026-12-28",
+    "published": "2026-12-29",
     "tags": [
       "SEBI",
       "REGULATION",
@@ -39,7 +39,7 @@
     "source": "SEBI Official Circulars",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Market Regulation",
-    "published": "2026-12-28",
+    "published": "2026-12-29",
     "tags": [
       "SEBI",
       "REGULATION",
@@ -55,7 +55,7 @@
     "source": "SEBI Official Circulars",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Market Regulation",
-    "published": "2026-12-28",
+    "published": "2026-12-29",
     "tags": [
       "SEBI",
       "REGULATION",
@@ -71,7 +71,7 @@
     "source": "SEBI Official Circulars",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Market Regulation",
-    "published": "2026-12-28",
+    "published": "2026-12-29",
     "tags": [
       "SEBI",
       "REGULATION",
@@ -81,21 +81,111 @@
   },
   {
     "id": "wire-6",
-    "title": "Park Medi World shares rise despite muted trends on Dalal Street; Equirus Securities sees 37% more gains | Target, SL",
-    "summary": "The small-cap stock opened at ₹231.72 apiece on NSE today and touched an intraday high of ₹236.79 on December 28.",
-    "url": "https://www.livemint.com/market/stock-market-news/park-medi-world-shares-rise-despite-muted-trends-on-dalal-street-equirus-securities-sees-37-more-gains-target-sl-11798445427488.html",
+    "title": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
+    "summary": "Capital market stocks: Motilal Oswal has shared a positive outlook on capital market stocks, including BSE, NSE, Groww and Angel One. The brokerage has raised its earnings estimates and shared revised target prices for each stock.",
+    "url": "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html",
     "source": "Livemint Markets",
     "category": "Capital Markets & MTF",
     "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 14:14:06 +0530",
+    "published": "Tue, 29 Dec 2026 15:24:23 +0530",
     "tags": [
+      "BROKER",
       "NSE",
-      "SECURITIES"
+      "GROWW",
+      "ANGEL ONE"
+    ],
+    "relevance_score": 5
+  },
+  {
+    "id": "wire-7",
+    "title": "F&amp;O trading: BSE to charge 15% additional exposure margin on 22 futures and options stocks from January 1 | List",
+    "summary": "BSE Clearing Limited (BSECL), a wholly owned subsidiary of BSE Limited, has announced to levy additional exposure margin of 15% on 22 futures and options (F amp;O) stocks, effective from January 1, 2027. nbsp;",
+    "url": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 14:47:00 +0530",
+    "tags": [
+      "BSE",
+      "TRADING",
+      "CLEARING"
+    ],
+    "relevance_score": 3
+  },
+  {
+    "id": "wire-8",
+    "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+    "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting g",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 12:15:11 +0530",
+    "tags": [
+      "BROKER",
+      "BSE"
     ],
     "relevance_score": 2
   },
   {
-    "id": "wire-7",
+    "id": "wire-9",
+    "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+    "summary": "Shares of electric two-wheeler maker Ola Electric rose as much as 8.28% today after the NSE selected it for inclusion",
+    "url": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
+    "source": "Inc42 Media",
+    "category": "Capital Markets & MTF",
+    "subcategory": "FinTech Innovation",
+    "published": "Tue, 29 Dec 2026 06:30:11 +0000",
+    "tags": [
+      "F&O",
+      "NSE"
+    ],
+    "relevance_score": 2
+  },
+  {
+    "id": "wire-10",
+    "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+    "summary": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and N",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 11:48:56 +0530",
+    "tags": [
+      "NSE"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-11",
+    "title": "Stock Market Live Updates: Sensex tumbles over 600 pts, Nifty below 25,200; PSU bank stocks drop",
+    "summary": "Stock Market Live Updates: Sensex tumbles over 600 pts, Nifty below 25,200; PSU bank stocks drop",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 07:03:06 +0530",
+    "tags": [
+      "NSE"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-12",
+    "title": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+    "summary": "Four BSE 500 stocks, including Fine Organic Industries, Engineers India and Honasa Consumer, touched fresh 52-week highs on Monday, with gains of up to 33% over a month.",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Mon, 28 Dec 2026 16:50:47 +0530",
+    "tags": [
+      "BSE"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-13",
     "title": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
     "summary": "Markets traded in a narrow range near year-end as rising crude prices and long-term bond yields fueled inflation and valuation concerns. Analysts nonetheless highlighted four short-term opportunities: HEG Advanced Materials, LIC Housing Finance, Eternal and Cipla. HEG's plan set entry at Rs 323, sto",
     "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
@@ -109,63 +199,7 @@
     "relevance_score": 1
   },
   {
-    "id": "wire-8",
-    "title": "Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each",
-    "summary": "Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Mon, 28 Dec 2026 07:18:19 +0530",
-    "tags": [
-      "NSE"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-9",
-    "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
-    "summary": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex, AI, consumption, commodities and exports, alongside stock pic",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sun, 27 Dec 2026 14:16:22 +0530",
-    "tags": [
-      "BROKER"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-10",
-    "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-    "summary": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks with market capitalisation below Rs 1,000 crore.",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sun, 27 Dec 2026 09:50:35 +0530",
-    "tags": [
-      "BSE"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-11",
-    "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-    "summary": "Sensex and Nifty remain down over 3% in 2026, but seven large-cap stocks with market capitalisations above Rs 50,000 crore have delivered multibagger returns. Laurus Labs, Ather Energy, Welspun Corp, Sona BLW, Cupid, Aegis Logistics and Aditya Infotech have more than doubled investor wealth this yea",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sun, 27 Dec 2026 09:42:20 +0530",
-    "tags": [
-      "NSE"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-12",
+    "id": "wire-14",
     "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
     "summary": "Analysts expect the market to maintain the bullish undertone as elections and corporate earnings season continue",
     "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
@@ -179,7 +213,7 @@
     "relevance_score": 1
   },
   {
-    "id": "wire-13",
+    "id": "wire-15",
     "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
     "summary": "Broader markets outperformed benchmarks, with the BSE Midcap and BSE Smallcap rising up to 0.9 percent",
     "url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
@@ -193,7 +227,7 @@
     "relevance_score": 1
   },
   {
-    "id": "wire-14",
+    "id": "wire-16",
     "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
     "summary": "India VIX, which measures near-term volatility saw a sharp fall of 18 percent to trade around 10.42",
     "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
@@ -207,70 +241,42 @@
     "relevance_score": 1
   },
   {
-    "id": "wire-15",
-    "title": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
-    "summary": "Cupid shares fell over 8% on 28 December amid recent profit-taking, despite approval for futures and options trading from 30 December 2026 and a proposed increase in promoter holding. The stock has surged 254% in 2026 but dropped about 15% in two weeks.",
-    "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-8-multibagger-stock-still-up-260-in-2026-key-support-resistance-levels-to-watch-outlook-ahead-11798450835991.html",
+    "id": "wire-17",
+    "title": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
+    "summary": "Emami shares rose nearly 9% on Tuesday, reaching an intraday high of ₹443, as trading volumes surged despite weak market sentiment. The move had no clear fundamental trigger. nbsp;",
+    "url": "https://www.livemint.com/market/emami-shares-rally-9-on-heavy-volumes-hit-a-four-week-high-whats-driving-the-fmcg-stock-higher-11798532632419.html",
     "source": "Livemint Markets",
-    "category": "Digital Lending & NBFC",
+    "category": "Capital Markets & MTF",
     "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 15:52:27 +0530",
+    "published": "Tue, 29 Dec 2026 15:06:19 +0530",
     "tags": [
       "TRADING"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-16",
-    "title": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices",
-    "summary": "Top 10 stocks to buy in 2027: Motilal Oswal has picked 10 stocks for 2027, with potential upside of up to 37 per cent. From Titan to Tech Mahindra, here are the brokerage’s top picks and their target prices",
-    "url": "https://www.livemint.com/market/stock-market-news/top-10-stocks-to-buy-in-2027-motilal-oswal-sees-up-to-37-upside-in-these-shares-check-target-prices-11798447041062.html",
+    "id": "wire-18",
+    "title": "Bonus shares, stock split: Up 180% in 2026! Multibagger stock hits new high rising 10% after announcement of record date",
+    "summary": "Multibagger stock today opened with an upside gap at ₹829 and touched record high of 914.70 on the NSE, logging 12% rise against the previous close of ₹816.25",
+    "url": "https://www.livemint.com/market/stock-market-news/bonus-shares-stock-split-up-180-in-2026-multibagger-stock-hits-new-high-rising-10-after-announcement-of-record-date-11798532121677.html",
     "source": "Livemint Markets",
     "category": "Capital Markets & MTF",
     "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 15:14:12 +0530",
-    "tags": [
-      "BROKER"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-17",
-    "title": "Small-cap stock under  ₹50 with 1:10 stock split history jumps 10% following Sensex, Nifty rebound; do you own?",
-    "summary": "Hazoor Multi Projects shares surged over 14% after the company secured a one-year, ₹132.75 crore NHAI contract to collect tolls and maintain facilities at a Tamil Nadu plaza. Despite the rally, the stock remains sharply lower over six months and in 2026.",
-    "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-50-with-1-10-stock-split-history-jumps-10-following-sensex-nifty-rebound-do-you-own-11798445844385.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 14:42:37 +0530",
+    "published": "Tue, 29 Dec 2026 14:30:00 +0530",
     "tags": [
       "NSE"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-18",
-    "title": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
-    "summary": "AJAX Engineering shares have risen nearly 37% in six months but fell over 4% on December 28 amid profit booking. Nuvama retained its BUY rating and raised its target price to ₹930, citing construction-sector mechanisation and the growth potential of its Veerya Attachments acquisition.",
-    "url": "https://www.livemint.com/market/stock-market-news/ajax-engineering-share-price-stock-gains-37-in-6-months-what-is-fuelling-the-rally-check-brokerage-target-price-11798441508766.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 14:03:58 +0530",
-    "tags": [
-      "BROKER"
-    ],
-    "relevance_score": 1
-  },
-  {
     "id": "wire-19",
-    "title": "Why this newly listed stock fell over 6% after hitting 52-week high today amid weak market | Do you own?",
-    "summary": "The stock opened at ₹1,020 apiece on NSE today, as compared to previous close of ₹974 on Thursday and touched an intraday low of ₹907.25 on December 28.",
-    "url": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-appl-containers-fell-over-6-after-hitting-52-week-high-today-amid-weak-market-do-you-own-11798441991066.html",
+    "title": "Multibagger stock: 129% up in 2026! Small-cap pharma stock hits 52-week high despite tepid market | Do you own?",
+    "summary": "Multibagger stock: Small-cap pharma stock opened at ₹28.62 apiece on NSE today and touched an intraday high of ₹32.40 on December 29.",
+    "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-129-up-in-2026-small-cap-pharma-stock-hits-52-week-high-despite-tepid-market-do-you-own-11798531567227.html",
     "source": "Livemint Markets",
     "category": "Capital Markets & MTF",
     "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 13:31:46 +0530",
+    "published": "Tue, 29 Dec 2026 14:07:19 +0530",
     "tags": [
       "NSE"
     ],
@@ -278,34 +284,118 @@
   },
   {
     "id": "wire-20",
-    "title": "Financial changes from January  2027: New banking rules, SMS alerts, compensation for digital fraud, credit card charges, tax changes and more",
-    "summary": "From January 2027, customers will see banking changes involving alerts, compensation and fees. RBI rules will set tighter standards for lenders and agents selling products or recovering loans. Eligible victims of qualifying banking fraud may recover 85% of losses, capped at Rs 25,000. Axis Bank will",
-    "url": "https://economictimes.indiatimes.com/wealth/invest/financial-changes-from-january-2027-new-banking-rules-sms-alerts-compensation-for-digital-fraud-credit-card-charges-tax-changes-and-more/articleshow/137054098.cms",
-    "source": "ET Wealth",
+    "title": "Multibagger auto ancillary stock rallies 620% in 3 years, Motilal Oswal sees another 25% upside - Do you own it? Outlook",
+    "summary": "Lumax Auto Technologies rose about 2.3% in Tuesday's trading after Motilal Oswal initiated coverage with a Buy rating and a ₹3,250 target, implying a 25% upside. nbsp;",
+    "url": "https://www.livemint.com/market/stock-market-news/multibagger-auto-ancillary-stock-rallies-620-in-3-years-motilal-oswal-sees-another-25-upside-do-you-own-it-target-11798529862211.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 14:00:52 +0530",
+    "tags": [
+      "TRADING"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-21",
+    "title": "Stock to buy: Timken India shares gain 9% in a year; Can the small-cap stock gain momentum? Expert view, target price",
+    "summary": "Timken shares rose more than 2% after Monarch Networth Capital highlighted improving technical indicators and strong quarterly results. The brokerage suggested an accumulation range of ₹3,080–3,160, targets of ₹3,500–3,800 over three to four months, and a closing-basis stop-loss below ₹2,680.",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-timken-india-shares-gain-9-in-a-year-can-the-small-cap-stock-gain-momentum-expert-view-target-price-11798530227836.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:43:26 +0530",
+    "tags": [
+      "BROKER"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-22",
+    "title": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
+    "summary": "A second FY27 guidance disappointment sent Cyient DLM shares sharply lower, as supply constraints undermined revenue and margin expectations. High valuation, weakening margins and management turnover amplified the decline. The recovery thesis now depends on improved execution in Q4 FY27 and Q1 FY28.",
+    "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-have-crashed-over-35-in-the-past-three-trading-sessions-lets-understand-why-and-what-lies-ahead-11798531183202.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:41:19 +0530",
+    "tags": [
+      "TRADING"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-23",
+    "title": "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details",
+    "summary": "PC Jeweller shares opened at ₹13 apiece on NSE today, as compared to previous close of ₹12.93 on Monday and touched an intraday high of ₹13.22 on December 29.",
+    "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-jumps-after-the-announcement-of-floor-price-for-qip-issue-check-relevant-date-other-details-11798526649177.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:04:22 +0530",
+    "tags": [
+      "NSE"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-24",
+    "title": "Stop using UPI apps for 7 days, and your bank statement will quietly expose a spending habit you didn’t know existed",
+    "summary": "A week without UPI payments can help reveal unnoticed spending habits. Use cash for everyday expenses, record purchases you considered making, and compare transaction patterns afterwards.",
+    "url": "https://www.livemint.com/money/stop-using-upi-apps-for-7-days-and-your-bank-statement-will-quietly-expose-a-spending-habit-you-didn-t-know-existed-11798537734725.html",
+    "source": "Livemint Money & Wealth",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Personal Finance & PMS",
+    "published": "Tue, 29 Dec 2026 15:28:28 +0530",
+    "tags": [
+      "NSE"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-25",
+    "title": "Digital loan fraud complaints more than double since 2023: Nirmala Sitharaman explains how to find genuine lending apps",
+    "summary": "Finance Minister Nirmala Sitharaman highlighted that complaints against illegal digital loan apps more than doubled, rising from 29,142 in 2023 to 66,772 by October 2026. Borrowers should verify apps through the RBI directory before taking a loan, she said.",
+    "url": "https://www.livemint.com/money/personal-finance/digital-loan-fraud-complaints-more-than-double-since-2023-nirmala-sitharaman-explains-how-to-find-genuine-lending-apps-11798522883078.html",
+    "source": "Livemint Money & Wealth",
     "category": "Regulatory (RBI/SEBI)",
-    "subcategory": "Wealth & Advisory",
-    "published": "Sat, 26 Dec 2026 16:32:24 +0530",
+    "subcategory": "Personal Finance & PMS",
+    "published": "Tue, 29 Dec 2026 12:45:01 +0530",
     "tags": [
       "RBI"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-21",
-    "title": "Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3 | Check full schedule",
-    "summary": "Banks across most parts of India will remain open for much of the week from December 28 to January 3, with closures in select cities for regional observances and New Year's Day. Here's the state-wise holiday schedule and the banking services customers can access.",
-    "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html",
-    "source": "Livemint Money & Wealth",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Personal Finance & PMS",
-    "published": "Mon, 28 Dec 2026 07:52:37 +0530",
+    "id": "wire-26",
+    "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+    "summary": "Noida-based logistics SaaS startup FarEye has filed its draft red herring prospectus (DRHP) with the SEBI for an IPO comprising",
+    "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+    "source": "Inc42 Media",
+    "category": "Regulatory (RBI/SEBI)",
+    "subcategory": "FinTech Innovation",
+    "published": "Tue, 29 Dec 2026 07:18:35 +0000",
     "tags": [
-      "BSE"
+      "SEBI"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-22",
+    "id": "wire-27",
+    "title": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
+    "summary": "WhatsApp users in Europe can exchange messages with people on participating rival apps even without downloading these apps themselves. On",
+    "url": "https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/",
+    "source": "Inc42 Media",
+    "category": "FinTech & WealthTech",
+    "subcategory": "FinTech Innovation",
+    "published": "Mon, 28 Dec 2026 11:56:16 +0000",
+    "tags": [
+      "EXCHANGE"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-28",
     "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
     "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints",
     "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
@@ -319,91 +409,223 @@
     "relevance_score": 1
   },
   {
-    "id": "wire-23",
-    "title": "The road is longer for small finance banks to make it big",
-    "summary": "RBI tightened universal-bank eligibility rules for small finance banks, emphasising scale, diversification and asset quality. Jana lost eligibility after new rules required average assets of ₹50,000 crore across four quarters. Equitas and Ujjivan remain eligible, but leadership vacancies are immedia",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/the-road-is-longer-for-small-finance-banks-to-make-it-big/articleshow/137090201.cms",
+    "id": "wire-29",
+    "title": "RBI sounds cyber alarm for banks, flags AI risks and quantum threat to encryption; lays out readiness roadmap",
+    "summary": "Preparing for tomorrow’s threats, the RBI is exploring automated cyber supervision and quantum-resistant protections as digital payments and fraud reshape India’s financial sector. MuleHunter.ai already spots mule accounts across 31 banks and circulates intelligence on fraud networks. An expansion t",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-sounds-cyber-alarm-for-banks-flags-ai-risks-and-quantum-threat-to-encryption-lays-out-readiness-roadmap/articleshow/137134339.cms",
     "source": "Economic Times BFSI",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Banking & Lending",
-    "published": "Mon, 28 Dec 2026 00:16:14 +0530",
+    "published": "Tue, 29 Dec 2026 14:49:10 +0530",
     "tags": [
       "RBI"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-24",
-    "title": "Yes Bank board to weigh fundraise options on December 30",
-    "summary": "The bank said the proposed fundraising could be undertaken through preferential allotment or other permissible routes, but did not disclose the amount it plans to raise. ET reported on December 25 that SMFG's banking subsidiary, Sumitomo Mitsui Banking Corporation (SMBC), is seeking to more than dou",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-board-to-weigh-fundraise-options-on-december-30/articleshow/137090168.cms",
+    "id": "wire-30",
+    "title": "Credit cards, loans &amp; growing discontent push complaints to RBI Ombudsman up 24% to 3.68 lakh in FY26",
+    "summary": "In 2025–26, complaints to RBI Ombudsman offices climbed 24.1% to nearly 368,000, even as resolution performance strengthened: 96.4% of handled cases were disposed of, compared with 93.1% a year earlier. Lending generated the most grievances; cards, deposits and digital banking made up much of the re",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/credit-cards-loans-growing-discontent-push-complaints-to-rbi-ombudsman-up-24-to-3-68-lakh-in-fy26/articleshow/137133999.cms",
     "source": "Economic Times BFSI",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Banking & Lending",
-    "published": "Mon, 28 Dec 2026 00:11:27 +0530",
+    "published": "Tue, 29 Dec 2026 14:26:45 +0530",
     "tags": [
       "RBI"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-25",
-    "title": "Piramal Finance growth targets well in hand, says MD &amp; CEO Jairam Sridharan",
-    "summary": "Piramal Finance adapts lending products to proposed RBI rules while expanding into businesses and new markets. CEO Jairam Sridharan said borrowing costs fell to 8.8% and could decline further after a credit-rating upgrade. Piramal has not passed rate increases to borrowers, though it may eventually ",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/piramal-finance-growth-targets-well-in-hand-says-ceo-jairam-sridharan/articleshow/137089875.cms",
+    "id": "wire-31",
+    "title": "Debt-free only on paper? Borrowers facing trouble even after loan closure",
+    "summary": "An RBI probe has unearthed a number of failures on banks' part after a customer closes his/her loan -- such as recovery calls continuing after repayment, delayed deeds and still-active credit tags. The findings come amid preparations to bring tougher rules for banks to make them more accountable.",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-probe-borrowers-face-recovery-agents-delayed-property-papers-credit-score-trouble-even-after-loan-closure/articleshow/137128433.cms",
     "source": "Economic Times BFSI",
     "category": "Regulatory (RBI/SEBI)",
     "subcategory": "Banking & Lending",
-    "published": "Mon, 28 Dec 2026 00:06:02 +0530",
+    "published": "Tue, 29 Dec 2026 11:53:04 +0530",
     "tags": [
       "RBI"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-26",
-    "title": "RBI opens door for foreign litigation funders in banks’ overseas debt recovery",
-    "summary": "RBI has allowed banks to hire foreign litigation funders for overseas debt recovery under specified safeguards. The permission requires compliance with outsourcing rules and FEMA guidelines, while banks must avoid relationships with funders or affiliates. Banks had sought approval, arguing third-par",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-opens-door-for-foreign-litigation-funders-in-banks-overseas-debt-recovery/articleshow/137048248.cms",
-    "source": "Economic Times BFSI",
-    "category": "Regulatory (RBI/SEBI)",
-    "subcategory": "Banking & Lending",
-    "published": "Sat, 26 Dec 2026 05:30:00 +0530",
-    "tags": [
-      "RBI"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-27",
-    "title": "Banks' cash squeeze tighter than ever; liquidity deficit in system hit record Rs 3.8 lakh cr",
-    "summary": "While the squeeze is expected to ease in January as government spending picks up, bankers and economists expect the RBI to undertake measures to inject durable liquidity in the March quarter to ease funding pressures. The liquidity deficit stood at Rs 3.52 lakh crore on December 22, marginally impro",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-cash-squeeze-tighter-than-ever-liquidity-deficit-in-system-hit-record-rs-3-8-lakh-cr/articleshow/137026278.cms",
-    "source": "Economic Times BFSI",
-    "category": "Regulatory (RBI/SEBI)",
-    "subcategory": "Banking & Lending",
-    "published": "Fri, 25 Dec 2026 05:31:00 +0530",
-    "tags": [
-      "RBI"
-    ],
-    "relevance_score": 1
-  },
-  {
-    "id": "wire-28",
-    "title": "Banks face margin squeeze as cheap deposit era ends",
-    "summary": "Deposit growth is struggling to keep pace with credit demand, intensifying competition among Indian banks. As customers move savings toward mutual funds and consumption increases, net financial savings weaken. Banks are seeing CASA balances lose ground to costlier term deposits, prompting higher dep",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-face-margin-squeeze-as-cheap-deposit-era-ends/articleshow/137025506.cms",
+    "id": "wire-32",
+    "title": "Japan's SMFG confirms plans to raise stake in Yes Bank, says no decision yet on proposed deal",
+    "summary": "SMFG confirmed it is considering buying additional Yes Bank shares but has made no decision. SMFG currently holds 24.99% of Yes Bank through its subsidiary, Sumitomo Mitsui Banking Corporation, in India. Reports say SMFG may seek more than 51% ownership, requiring regulatory approval and an open off",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-confirms-plans-to-raise-stake-in-yes-bank-says-no-decision-yet-on-proposed-deal/articleshow/137120255.cms",
     "source": "Economic Times BFSI",
     "category": "Digital Lending & NBFC",
     "subcategory": "Banking & Lending",
-    "published": "Thu, 24 Dec 2026 23:59:46 +0530",
+    "published": "Tue, 29 Dec 2026 05:00:00 +0530",
     "tags": [
-      "BOND"
+      "SECURITIES"
     ],
     "relevance_score": 1
   },
   {
-    "id": "wire-29",
+    "id": "wire-33",
+    "title": "NBFCs lean more on banks for funding",
+    "summary": "NBFCs increased reliance on bank funding in the first half of FY27, with total borrowings reaching ₹52.53 lakh crore by September and bank borrowings rising 8.7% since March. Despite improved asset quality, stress worsened in accounts with exposures of ₹5 crore or more, where gross NPAs rose to 3.7%",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms",
+    "source": "Economic Times BFSI",
+    "category": "Regulatory (RBI/SEBI)",
+    "subcategory": "Banking & Lending",
+    "published": "Tue, 29 Dec 2026 00:11:01 +0530",
+    "tags": [
+      "RBI"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-34",
+    "title": "Gold loans of banks rise 73% in H1 FY27",
+    "summary": "Bank loans against gold jewellery rose 73% to ₹5.85 lakh crore in October, data showed. Gold loans grew 123.7% in FY26, reaching ₹4.61 lakh crore, against ₹2.06 lakh crore previously. The RBI cited higher gold prices, secured-lending preference and increased loan-to-value limits for small-ticket loa",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/gold-loans-of-banks-rise-73-in-h1-fy27/articleshow/137120304.cms",
+    "source": "Economic Times BFSI",
+    "category": "Regulatory (RBI/SEBI)",
+    "subcategory": "Banking & Lending",
+    "published": "Tue, 29 Dec 2026 00:08:03 +0530",
+    "tags": [
+      "RBI"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-35",
+    "title": "Kotak Mahindra Bank elevates Jaideep Hansraj, Paritosh Kashyap as joint MDs",
+    "summary": "RBI approved Hansraj and Kashyap as Kotak Mahindra Bank joint managing directors from January 2027. Their appointments accompany Anup Kumar Saha's succession to Ashok Vaswani as Kotak's chief executive officer. Saha joined Kotak in January 2026 from Bajaj Finance, and both executives will support hi",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-elevates-jaideep-hansraj-paritosh-kashyap-as-joint-mds/articleshow/137115793.cms",
+    "source": "Economic Times BFSI",
+    "category": "Regulatory (RBI/SEBI)",
+    "subcategory": "Banking & Lending",
+    "published": "Mon, 28 Dec 2026 21:24:07 +0530",
+    "tags": [
+      "RBI"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-36",
+    "title": "Young Indians drive surge in debt settlement requests as loan stress mounts",
+    "summary": "Zavo expects borrowers in India to seek debt settlements during 2026, as borrowers hold loans and cards. Nearly three-quarters of settlement seekers will be below 35, and many will have at least three debts. Borrowers aged 25 to 34 will owe Rs 2.1 lakh on average, with repayments consuming 45% of ea",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/young-indians-drive-surge-in-debt-settlement-requests-as-loan-stress-mounts/articleshow/137115653.cms",
+    "source": "Economic Times BFSI",
+    "category": "Digital Lending & NBFC",
+    "subcategory": "Banking & Lending",
+    "published": "Mon, 28 Dec 2026 21:18:10 +0530",
+    "tags": [
+      "SETTLEMENT"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-37",
+    "title": "Bank bad loans fall to 1.5% in September, RBI says; NPAs hit multi-decade low",
+    "summary": "RBI's report recorded bad loans at 1.7% in March 2026, from 2.2% a year earlier. By September, gross and net non-performing loan ratios declined further to 1.5% and 0.3%, respectively. Public and private lenders lowered ratios, while gross NPAs fell to Rs 3.87 lakh crore. Bank recoveries reached Rs ",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-bad-loans-fall-to-1-5-in-september-rbi-says-npas-hit-multi-decade-low/articleshow/137110070.cms",
+    "source": "Economic Times BFSI",
+    "category": "Regulatory (RBI/SEBI)",
+    "subcategory": "Banking & Lending",
+    "published": "Mon, 28 Dec 2026 18:01:25 +0530",
+    "tags": [
+      "RBI"
+    ],
+    "relevance_score": 1
+  },
+  {
+    "id": "wire-38",
+    "title": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
+    "summary": "Four Nifty500 stocks that gained over 4.5% on December 28 featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below.",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 10:18:00 +0530",
+    "tags": [
+      "MARKETS",
+      "BFSI"
+    ],
+    "relevance_score": 0
+  },
+  {
+    "id": "wire-39",
+    "title": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
+    "summary": "Endurance Technologies, UNO Minda and Dr Reddy's Laboratories featured on StockEdge's White Marubozu scan of the Nifty500. The bullish candlestick, with no upper shadow and little or no lower shadow, points to strong buying momentum through the session. Endurance led with a 5.03% gain, followed by U",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 10:13:56 +0530",
+    "tags": [
+      "MARKETS",
+      "BFSI"
+    ],
+    "relevance_score": 0
+  },
+  {
+    "id": "wire-40",
+    "title": "Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?",
+    "summary": "Ten Nifty Microcap 250 stocks delivered triple-digit gains in 2026, beating broader benchmarks. Sigma Advanced Systems led with a 403.67% rise, reflecting its defence, aerospace and technology services presence. Shilpa Medicare, Diamond Power Infrastructure and Aeroflex Industries advanced 197.45%, ",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 09:37:01 +0530",
+    "tags": [
+      "MARKETS",
+      "BFSI"
+    ],
+    "relevance_score": 0
+  },
+  {
+    "id": "wire-41",
+    "title": "Syrma SGS Technology among 6 stocks closing above VWAP",
+    "summary": "Six Nifty500 stocks, including Syrma SGS Technology, Tenneco Clean Air India and eClerx Services, closed over 1.5% above their respective volume-weighted average prices (VWAPs) on December 28, according to StockEdge technical scan data. The scan highlights stocks that ended the session above their v",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 08:58:03 +0530",
+    "tags": [
+      "MARKETS",
+      "BFSI"
+    ],
+    "relevance_score": 0
+  },
+  {
+    "id": "wire-42",
+    "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+    "summary": "Four Nifty500 stocks, including Yes Bank, eClerx Services, PG Electroplast and Emami, gained over 1.5% and closed above their respective 200-day moving averages on December 28, according to StockEdge's technical scan data. The breakout signals a potential improvement in their long-term price trends.",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Tue, 29 Dec 2026 08:23:34 +0530",
+    "tags": [
+      "MARKETS",
+      "BFSI"
+    ],
+    "relevance_score": 0
+  },
+  {
+    "id": "wire-43",
+    "title": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
+    "summary": "Contra funds invest in stocks and sectors shunned by the market, betting on a recovery. Understand their strategy, risks, differences from value funds and suitability for your portfolio.",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
+    "source": "ET Markets - Stocks & Broking",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Broking & Markets",
+    "published": "Mon, 28 Dec 2026 19:56:25 +0530",
+    "tags": [
+      "MARKETS",
+      "BFSI"
+    ],
+    "relevance_score": 0
+  },
+  {
+    "id": "wire-44",
     "title": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
     "summary": "On 24 December, the RSI Trending Up scan flagged four Nifty500 stocks that gained over 6%, based on StockEdge data. Jubilant Ingrevia had the highest reading, with RSI at 69.83 against 47.63 earlier, at Rs 662.4.",
     "url": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
@@ -418,7 +640,7 @@
     "relevance_score": 0
   },
   {
-    "id": "wire-30",
+    "id": "wire-45",
     "title": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
     "summary": "Kirloskar Oil Engines showed the widest gap, closing at Rs 1,633.8 against a VWAP of Rs 1,684.3, about 3.0% below.",
     "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
@@ -433,7 +655,7 @@
     "relevance_score": 0
   },
   {
-    "id": "wire-31",
+    "id": "wire-46",
     "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
     "summary": "Six Nifty200 stocks, including Mphasis, United Spirits, Wipro and Godrej Properties, closed below their respective 200-day moving averages (DMA) on December 24, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to assess a stock's long-term trend.",
     "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
@@ -448,7 +670,7 @@
     "relevance_score": 0
   },
   {
-    "id": "wire-32",
+    "id": "wire-47",
     "title": "D-Street's decade-long winning run at risk as AI hedge fades",
     "summary": "Indian equities fell in December, placing their decade-long winning streak at risk of ending this year. Concerns about software exporters, dollar strength and semiconductor recovery weakened sentiment after November’s market rally. Foreign investors brought seventeen billion dollars into India since",
     "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
@@ -463,97 +685,7 @@
     "relevance_score": 0
   },
   {
-    "id": "wire-33",
-    "title": "Four blind spots for investors in Indian stocks in 2027",
-    "summary": "India’s equity market has lagged peers despite growth, as currency weakness has reduced relative returns. AI could disrupt India’s software exports and outsourcing services, which depend on routine, hourly work. Job losses may curb consumer demand and weaken borrowers’ repayment capacity, creating r",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Mon, 28 Dec 2026 06:50:48 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-34",
-    "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-    "summary": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility.",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sun, 27 Dec 2026 10:00:00 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-35",
-    "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
-    "summary": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sat, 26 Dec 2026 17:56:00 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-36",
-    "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
-    "summary": "Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra’s lower-duty MML category pressured mass IMFL brands, it said, adding that Telangana’s payment delays highlighted working capital risks.",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sat, 26 Dec 2026 15:30:42 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-37",
-    "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
-    "summary": "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness. Analysts identify resistance at 25,750–26,000 and support around 25,000, with a ",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sat, 26 Dec 2026 15:07:44 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-38",
-    "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-    "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth.",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-    "source": "ET Markets - Stocks & Broking",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Broking & Markets",
-    "published": "Sat, 26 Dec 2026 14:26:56 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-39",
+    "id": "wire-48",
     "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
     "summary": "Grasim Industries, Bharti Airtel, Nestle India, Maruti Suzuki and HCL Technologies were the biggest Nifty gainers, while losers included Sun Pharma, BPCL, Reliance Industries, MM and Hindalco Industries",
     "url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
@@ -568,149 +700,14 @@
     "relevance_score": 0
   },
   {
-    "id": "wire-40",
-    "title": "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally?",
-    "summary": "US Markets today: US stock market futures indicated a weak start on Wall Street today. The Nasdaq 100 Futures declined more than 1% to trade at 27,973, with AI stocks leading the rout. Micron Technology, Anthropic, and Nvidia Corporation stocks declined up to 4% in futures trade.",
-    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-futures-down-1-nvidia-anthropic-micron-fall-up-to-4-can-cuba-tensions-spoil-santa-rally-11798453202283.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 15:59:21 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-41",
-    "title": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
-    "summary": "HDFC Bank shares are poised to break a 12-year run of annual gains, down 13.5% in 2026 despite a November rebound. Leadership uncertainty, governance concerns, and questions about growth and profitability weighed on the stock. nbsp;",
-    "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 15:17:25 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-42",
-    "title": "US markets today: Will Santa rally continue in Xerox, Kodak shares amid AI-powered cyberattacks? Experts' views, targets",
-    "summary": "US markets today: Following the Santa rally on Wall Street and fear of AI-powered cyberattacks, Xerox share price ascended from $0.55 to $1.31 per stock in six straight sessions",
-    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-will-santa-rally-continue-in-xerox-kodak-shares-amid-ai-powered-cyberattacks-experts-views-targets-11798446562583.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 14:53:19 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-43",
-    "title": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
-    "summary": "Suzlon Energy share price has crashed nearly 40% in 2026 so far. Experts have shares a positive outlook on Suzlon Energy stock, saying the company has strong order book which provides revenue visibility. nbsp;",
-    "url": "https://www.livemint.com/market/stock-market-news/suzlon-energy-share-price-jumps-7-renewable-energy-stock-down-40-in-2026-should-you-buy-or-sell-outlook-for-2027-11798446835953.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 14:12:58 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-44",
-    "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
-    "summary": "Stock Market Outlook for 2027: A sustained fall in crude oil prices to $70 a barrel could fuel a broader stock market rally, says Axis Mutual Fund. The fund sees opportunities in capital goods, auto ancillaries and electronics manufacturing services.",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 13:56:17 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-45",
-    "title": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
-    "summary": "After a difficult start to the year, Indian equities rebounded as crude prices retreated, corporate results improved and overseas investors returned. 17 Nifty 50 constituents posted gains of 10% to 61%, but December losses and weakness in major heavyweights kept the index in negative territory.",
-    "url": "https://www.livemint.com/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 13:19:17 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-46",
-    "title": "Gold price prediction 2027: MCX rate 8% down in 2026!  ₹1 lakh or  ₹1.50 lakh? Where will it go next year? Explained",
-    "summary": "Gold price today: The MCX gold rate today is arouond ₹1,25,000 per 10 gm, nearly 8% below the close price of ₹1,35,447 on 31 December 2025",
-    "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 12:55:05 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-47",
-    "title": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
-    "summary": "Bank of India shares have fallen nearly 10% in 10 days amid three cyber incident disclosures. The PSU lender has temporarily suspended fund transfers and beneficiary additions across digital banking platforms.",
-    "url": "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 12:40:36 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
-    "id": "wire-48",
-    "title": "Multibagger stock Sterlite Technologies shares jumps 4%, rallies 469% in 2026 —Can the rally continue? What's next?",
-    "summary": "Sterlite Technologies shares rose more than 4% after the company announced about $108 million in new optical connectivity orders from an international hyperscale partner. The orders add to momentum fueled by strong Q2 FY27 results and growing demand for AI and data-centre infrastructure.",
-    "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-sterlite-technologies-shares-jumps-4-rallies-469-in-2026-can-the-rally-continue-whats-next-11798438872548.html",
-    "source": "Livemint Markets",
-    "category": "Capital Markets & MTF",
-    "subcategory": "Exchanges & Equities",
-    "published": "Mon, 28 Dec 2026 12:29:20 +0530",
-    "tags": [
-      "MARKETS",
-      "BFSI"
-    ],
-    "relevance_score": 0
-  },
-  {
     "id": "wire-49",
-    "title": "CM Kamal Yojana: Who can get ₹20,000 assistance and a ₹10 lakh interest-free loan? How to apply",
-    "summary": "CM Kamal Yojana: Who can get ₹20,000 assistance and a ₹10 lakh interest-free loan? How to apply",
-    "url": "https://economictimes.indiatimes.com/wealth/save/cm-kamal-yojana-who-can-get-20000-assistance-and-a-10-lakh-interest-free-loan-how-to-apply/slideshow/137101232.cms",
-    "source": "ET Wealth",
+    "title": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
+    "summary": "HUDCO shares rose 7% after fresh financing developments, including a $300 million AIIB loan for climate-resilient infrastructure in Amaravati and a ₹5,000 cr commitment to Mumbai’s Dharavi redevelopment. Analysts remain cautious, identifying ₹173–175 as key resistance after a steep 2026 decline.",
+    "url": "https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html",
+    "source": "Livemint Markets",
     "category": "Digital Lending & NBFC",
-    "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 12:50:32 +0530",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 15:17:25 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -719,13 +716,13 @@
   },
   {
     "id": "wire-50",
-    "title": "Budget 2027: 5 key income-tax issues the government must address, from clubbing rules to the Black Money Act",
-    "summary": "Budget 2027 should revisit the clubbing of income from assets gifted to daughters-in-law, extend healthcare deductions to senior citizens under the new tax regime, allow updated returns after scrutiny notices, align the Black Money Act with the updated return scheme, and prevent overlapping TDS/TCS ",
-    "url": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms",
-    "source": "ET Wealth",
-    "category": "FinTech & WealthTech",
-    "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 12:46:34 +0530",
+    "title": "Small-cap pharma stock under  ₹100 shows resilience against sharp sell-off in Indian stock market today; do you own?",
+    "summary": "Lord’s Mark Industries received EU MDR certification for its surgical and wound care products, enabling sales across EU and EEA markets. Shares initially rose Tuesday but were down 1.37% at ₹56.10 by 3:10 pm.",
+    "url": "https://www.livemint.com/market/stock-market-news/smallcap-pharma-stock-under-rs-100-shows-resilience-against-sharp-sell-off-in-indian-stock-market-today-do-you-own-11798535991082.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 15:13:24 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -734,13 +731,13 @@
   },
   {
     "id": "wire-51",
-    "title": "5 retirement myths wealthy Indians still believe (and what the numbers say)",
-    "summary": "Spending doesn't halve at 60, rent isn't a pension, and FDs can lose to inflation. Check 5 retirement beliefs of affluent Indians against real numbers.",
-    "url": "https://economictimes.indiatimes.com/wealth/save/5-retirement-myths-wealthy-indians-still-believe-and-what-the-numbers-say/slideshow/137099773.cms",
-    "source": "ET Wealth",
-    "category": "FinTech & WealthTech",
-    "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 12:00:13 +0530",
+    "title": "Railway stock dividend alert: Last chance to buy Ircon shares to qualify for  ₹2/share; record date, dividend history",
+    "summary": "Ircon International declared an interim dividend of ₹2 per equity share for FY27, payable within 30 days. December 30 is the last day to buy shares for eligibility ahead of the December 31 record date. The stock has dropped sharply as railway-sector order growth and earnings face pressure.",
+    "url": "https://www.livemint.com/market/stock-market-news/railway-stock-dividend-alert-last-chance-to-buy-ircon-shares-to-qualify-for-rs-2-share-record-date-dividend-history-11798528164345.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:48:42 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -749,13 +746,13 @@
   },
   {
     "id": "wire-52",
-    "title": "EPF 2026 changes: Higher salary coverage, easier withdrawals and 7 more PF rule updates employees should know",
-    "summary": "EPF 2026 changes: Higher salary coverage, easier withdrawals and 7 more PF rule updates employees should know",
-    "url": "https://economictimes.indiatimes.com/wealth/save/epf-2026-changes-higher-salary-coverage-easier-withdrawals-and-7-more-pf-rule-updates-employees-should-know/slideshow/137097813.cms",
-    "source": "ET Wealth",
-    "category": "FinTech & WealthTech",
-    "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 10:33:57 +0530",
+    "title": "RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date",
+    "summary": "RVNL dividend 2026 record date: RVNL shares are in focus as the last date to buy the stock to qualify for the ₹1 interim dividend is approaching. The railway PSU has fixed December 31 as the record date for the dividend",
+    "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:40:12 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -764,13 +761,13 @@
   },
   {
     "id": "wire-53",
-    "title": "Grandson's property rights: Ancestral or self-acquired, can you claim a share?",
-    "summary": "Can a grandson claim his grandfather's property? Know the rules on self-acquired and ancestral property, wills and the latest Supreme Court ruling.",
-    "url": "https://economictimes.indiatimes.com/wealth/legal/will/grandson-rights-grandfather-property-india/slideshow/137096560.cms",
-    "source": "ET Wealth",
-    "category": "FinTech & WealthTech",
-    "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 09:36:19 +0530",
+    "title": "SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike",
+    "summary": "FDI limit in public sector banks: Currently, FDI in PSBs (public sector banks) is restricted to 20% of the paid-up capital. Jefferies said that raising the FDI limit in public sector banks will broaden foreign institutional participation and improve stock liquidity.",
+    "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:26:56 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -779,13 +776,13 @@
   },
   {
     "id": "wire-54",
-    "title": "TCS, HUL, Asian Paints among India's biggest wealth destroyers of 2021-26",
-    "summary": "TCS, HUL, Asian Paints among India's biggest wealth destroyers of 2021-26",
-    "url": "https://economictimes.indiatimes.com/wealth/invest/tcs-hul-asian-paints-among-indias-biggest-wealth-destroyers-of-2021-26/slideshow/137096405.cms",
-    "source": "ET Wealth",
-    "category": "FinTech & WealthTech",
-    "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 09:25:54 +0530",
+    "title": "Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed",
+    "summary": "The share-price slide appears driven more by rising risk concerns than weak recent earnings. Key worries include a bauxite supply dispute, expected aluminium-market pressures, restrictions and pledged shares linked to parent-company borrowing, and management uncertainty. nbsp;",
+    "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-down-nearly-20-in-dec-quarter-despite-sept-being-best-ever-quarter-know-why-it-crashed-11798528368942.html",
+    "source": "Livemint Markets",
+    "category": "Capital Markets & MTF",
+    "subcategory": "Exchanges & Equities",
+    "published": "Tue, 29 Dec 2026 13:04:03 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -794,13 +791,13 @@
   },
   {
     "id": "wire-55",
-    "title": "5 career resolutions to ditch in 2027: Rethink your goals for better growth",
-    "summary": "As 2026 unfolds, workers can measure whether their achievements have turned effort, time, pay growth, and career decisions into meaningful returns. Apply time saved with AI to workplace challenges, not just higher output. Before accepting an offer or postponing a move, weigh take-home pay, costs, du",
-    "url": "https://economictimes.indiatimes.com/wealth/earn/5-career-resolutions-to-ditch-in-2027-rethink-your-goals-for-better-growth/articleshow/137042801.cms",
+    "title": "I'm 21. Can I build Rs 50 lakh corpus in 10 years with SIPs, stocks, gold and silver ETFs?",
+    "summary": "ET Wealth Reader's Query: I am 21, targeting Rs 50 lakh over the next 10 years. I have invested Rs 50,000 in a large-cap fund and run monthly SIPs of Rs 1,000 each in large-, mid- and small-cap funds, and Rs 800 in a balanced advantage fund. I also invest occasionally in stocks and hold Tata gold an",
+    "url": "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms",
     "source": "ET Wealth",
     "category": "FinTech & WealthTech",
     "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 06:30:00 +0530",
+    "published": "Tue, 29 Dec 2026 14:02:19 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -809,13 +806,13 @@
   },
   {
     "id": "wire-56",
-    "title": "Holiday season: Why meaningful giving matters more than the ritual of gifting",
-    "summary": "The one simplification that has caught on is to allow the recipient to choose whatever they wish. There is a growth in cash and gift cards, which reduces stress for the giver and provides choices for the recipient. Corporate gifts have made this shift, providing the incentive for families to also co",
-    "url": "https://economictimes.indiatimes.com/wealth/spend/holiday-season-why-meaningful-giving-matters-more-than-the-ritual-of-gifting/articleshow/137042336.cms",
+    "title": "Aadhaar Update Deadline 2027: UIDAI announces 3 important dates for email, document and biometric updates",
+    "summary": "Aadhaar Update Deadline 2027: UIDAI announces 3 important dates for email, document and biometric updates",
+    "url": "https://economictimes.indiatimes.com/wealth/save/aadhaar-update-deadline-2027-uidai-announces-3-important-dates-for-email-document-and-biometric-updates/slideshow/137133017.cms",
     "source": "ET Wealth",
     "category": "FinTech & WealthTech",
     "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 06:30:00 +0530",
+    "published": "Tue, 29 Dec 2026 13:42:11 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -824,13 +821,13 @@
   },
   {
     "id": "wire-57",
-    "title": "Credit card devaluations: More benefit cuts expected in 2027; should you reassess your card?",
-    "summary": "Credit card changes in 2026: Choose credit cards for their utility, not their perceived prestige. Banks will keep introducing attractive benefits to acquire customers, but they will also keep withdrawing or modifying them when the economics stop working.",
-    "url": "https://economictimes.indiatimes.com/wealth/spend/credit-card-devaluations-more-benefit-cuts-expected-in-2027-should-you-reassess-your-card/articleshow/137041781.cms",
+    "title": "8th Pay Commission fitment factor: Level 10 employees may get ₹35,000 HRA; check calculations",
+    "summary": "8th Pay Commission fitment factor: Level 10 employees may get ₹35,000 HRA; check calculations",
+    "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-fitment-factor-news-level-10-employees-may-get-35000-hra-check-4-fitment-factor-calculations/slideshow/137130915.cms",
     "source": "ET Wealth",
-    "category": "Digital Lending & NBFC",
+    "category": "FinTech & WealthTech",
     "subcategory": "Wealth & Advisory",
-    "published": "Mon, 28 Dec 2026 06:30:00 +0530",
+    "published": "Tue, 29 Dec 2026 12:20:35 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -839,13 +836,13 @@
   },
   {
     "id": "wire-58",
-    "title": "If I lend Rs 30 lakh to my daughter-in-law, will there be any income tax implications for either of us?",
-    "summary": "ET Wealth Reader's Query: My daughter-in-law needs Rs 30 lakh to buy a plot. Can I lend her the amount, and will there be any income tax implications for either of us?",
-    "url": "https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms",
+    "title": "Missed the December 15 advance tax deadline? How to pay now and avoid a bigger tax bill",
+    "summary": "Missed the December 15 advance tax deadline? How to pay now and avoid a bigger tax bill",
+    "url": "https://economictimes.indiatimes.com/wealth/tax/missed-the-december-15-advance-tax-deadline-how-to-pay-now-and-avoid-a-bigger-tax-bill/slideshow/137128471.cms",
     "source": "ET Wealth",
     "category": "FinTech & WealthTech",
     "subcategory": "Wealth & Advisory",
-    "published": "Sat, 26 Dec 2026 08:10:00 +0530",
+    "published": "Tue, 29 Dec 2026 10:47:10 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -854,13 +851,13 @@
   },
   {
     "id": "wire-59",
-    "title": "10 best Christmas holiday destinations around the world that look straight out of a fairytale",
-    "summary": "10 best Christmas holiday destinations around the world that look straight out of a fairytale",
-    "url": "https://economictimes.indiatimes.com/wealth/plan/10-best-christmas-holiday-destinations-around-the-world-that-look-straight-out-of-a-fairytale/slideshow/137031778.cms",
+    "title": "Gold and stocks turn volatile, but real estate stays strong: 3 property segments drive growth in 2026",
+    "summary": "Gold and stocks turn volatile, but real estate stays strong: 3 property segments drive growth in 2026",
+    "url": "https://economictimes.indiatimes.com/wealth/invest/gold-and-stocks-turn-volatile-but-real-estate-stays-strong-3-property-segments-drive-growth-in-2026/slideshow/137127244.cms",
     "source": "ET Wealth",
     "category": "FinTech & WealthTech",
     "subcategory": "Wealth & Advisory",
-    "published": "Fri, 25 Dec 2026 08:59:38 +0530",
+    "published": "Tue, 29 Dec 2026 09:33:11 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
@@ -869,13 +866,13 @@
   },
   {
     "id": "wire-60",
-    "title": "India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future",
-    "summary": "India's Infrastructure Growth: Unlocking Investment &amp; Building a Resilient Future",
-    "url": "https://economictimes.indiatimes.com/wealth/invest/indias-infrastructure-growth-unlocking-investment-building-a-resilient-future/videoshow/137010821.cms",
+    "title": "Got a raise but still broke? Fix these 5 money habits first",
+    "summary": "Got a raise but still broke? Fix these 5 money habits first",
+    "url": "https://economictimes.indiatimes.com/wealth/save/got-a-raise-but-still-broke-fix-these-5-money-habits-first/slideshow/137126944.cms",
     "source": "ET Wealth",
-    "category": "FinTech & WealthTech",
+    "category": "Capital Markets & MTF",
     "subcategory": "Wealth & Advisory",
-    "published": "Thu, 24 Dec 2026 15:19:11 +0530",
+    "published": "Tue, 29 Dec 2026 09:13:48 +0530",
     "tags": [
       "MARKETS",
       "BFSI"
