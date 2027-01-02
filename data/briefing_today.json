@@ -1,6 +1,6 @@
 {
-  "date": "January 01, 2027",
-  "generated_at": "10:25 AM IST",
+  "date": "January 02, 2027",
+  "generated_at": "09:42 AM IST",
   "reading_time_minutes": 8,
   "top_macro_signals": [
     "SEBI and RBI tightening risk architectures while accelerating instant digital rails (Account Aggregator, vKYC).",
@@ -10,6 +10,23 @@
   "briefing_cards": [
     {
       "id": "card-1",
+      "headline": "SEBI: Removal of Additional Disclosure Framework",
+      "category": "Regulatory (RBI/SEBI)",
+      "source": "SEBI Official Circulars",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "summary": "Securities and Exchange Board of India circular: Removal of Additional Disclosure Framework",
+      "pl_impact": "Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs.",
+      "action_trigger": "Highlight on LinkedIn: 'How Forward-Looking BFSI Teams Turn SEBI Official Circulars Directives into Scaled Distribution Moats.'",
+      "tags": [
+        "BFSI",
+        "Growth",
+        "FinTech",
+        "Strategy"
+      ],
+      "audio_text": "Story from SEBI Official Circulars: SEBI: Removal of Additional Disclosure Framework. Details: Securities and Exchange Board of India circular: Removal of Additional Disclosure Framework. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
+    },
+    {
+      "id": "card-2",
       "headline": "SEBI: Framework for deployment of funds by Clearing Corporations",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -26,7 +43,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Framework for deployment of funds by Clearing Corporations. Details: Securities and Exchange Board of India circular: Framework for deployment of funds by Clearing Corporations. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-2",
+      "id": "card-3",
       "headline": "SEBI: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -43,7 +60,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments. Details: Securities and Exchange Board of India circular: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-3",
+      "id": "card-4",
       "headline": "SEBI: Review of Framework related to exit offer in case of change in sponsor for REITs​",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -60,7 +77,7 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Review of Framework related to exit offer in case of change in sponsor for REITs​. Details: Securities and Exchange Board of India circular: Review of Framework related to exit offer in case of change in sponsor for REITs​. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-4",
+      "id": "card-5",
       "headline": "SEBI: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
       "category": "Regulatory (RBI/SEBI)",
       "source": "SEBI Official Circulars",
@@ -77,38 +94,21 @@
       "audio_text": "Story from SEBI Official Circulars: SEBI: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs. Details: Securities and Exchange Board of India circular: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs. Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
     },
     {
-      "id": "card-5",
-      "headline": "SEBI: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-      "category": "Regulatory (RBI/SEBI)",
-      "source": "SEBI Official Circulars",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
-      "summary": "Securities and Exchange Board of India circular: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-      "pl_impact": "Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs.",
-      "action_trigger": "Highlight on LinkedIn: 'How Forward-Looking BFSI Teams Turn SEBI Official Circulars Directives into Scaled Distribution Moats.'",
-      "tags": [
-        "BFSI",
-        "Growth",
-        "FinTech",
-        "Strategy"
-      ],
-      "audio_text": "Story from SEBI Official Circulars: SEBI: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs). Details: Securities and Exchange Board of India circular: Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs). Strategic P&L take: Strategic implications for customer onboarding TAT and verification overhead. Requires immediate API evaluation to prevent journey drop-offs."
-    },
-    {
       "id": "card-6",
-      "headline": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
-      "category": "FinTech & WealthTech",
+      "headline": "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka",
+      "category": "Capital Markets & MTF",
       "source": "ET Markets - Stocks & Broking",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
-      "summary": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yielding 10-11%.",
-      "pl_impact": "Opportunities to optimize CAC payback and expand high-yield cross-sell corridors (PMS, structured notes) across the active digital client base.",
-      "action_trigger": "Engage peer group on product-led growth loops and automated lifecycle servicing.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-groww-poised-to-benefit-from-stronger-volumes-mtf-expansion-and-retail-participation-siddhartha-khemka/articleshow/137241329.cms",
+      "summary": "Motilal Oswal sees stronger earnings prospects for BSE and Groww, driven by recovering derivatives volumes, rising retail participation, margin funding expansion and revenue diversification.",
+      "pl_impact": "Direct impact on collateral utilization and net interest margins (NIM). Brokerages scaling automated risk platforms can expand MTF books with controlled capital adequacy.",
+      "action_trigger": "Post on LinkedIn: 'The Structural MTF Advantage: Why Technology & Real-Time Risk Surpass Aggressive Fee Discounting in Broking Economics.'",
       "tags": [
         "BFSI",
         "Growth",
         "FinTech",
         "Strategy"
       ],
-      "audio_text": "Story from ET Markets - Stocks & Broking: Beyond Rate Cuts: What will shape India's fixed income markets in 2027?. Details: IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yielding 10-11%.. Strategic P&L take: Opportunities to optimize CAC payback and expand high-yield cross-sell corridors (PMS, structured notes) across the active digital client base."
+      "audio_text": "Story from ET Markets - Stocks & Broking: BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka. Details: Motilal Oswal sees stronger earnings prospects for BSE and Groww, driven by recovering derivatives volumes, rising retail participation, margin funding expansion and revenue diversification.. Strategic P&L take: Direct impact on collateral utilization and net interest margins (NIM). Brokerages scaling automated risk platforms can expand MTF books with controlled capital adequacy."
     }
   ]
 }
